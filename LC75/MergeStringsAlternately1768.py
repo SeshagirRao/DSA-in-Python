@@ -18,7 +18,7 @@ def MergeStringsAlternately(s1, s2):
 """
 This 2nd part can also be delt with the slicing with out anykinda extra loops or conditonals
     s3.extend(s1[i:])
-    s3.extend(s2[j:])  #use extend, not append here..!
+    s3.extend(s2[j:])  #use extend, not append here..! for now it works, but needed to know the difference
 
     then return..
 """
