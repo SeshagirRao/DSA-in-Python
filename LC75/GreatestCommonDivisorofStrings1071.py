@@ -1,12 +1,36 @@
-def GreatestCommonDivisorofStrings(str1, str2):
-    if len(str1)>len(str2):
-        short=str2
+"""
+def greatestCommonDivisorOfStrings(str1, str2):
+    if len(str1)>=len(str2):
+        short = str2
     else:
         short = str1
-    for k in(len(short),0,-1):
-        prefix=short[:k]
-        if len(str1)%k==0 and len(str2)%k==0:
-            if prefix*(len(str1)//k) == prefix *(len(str2)//k)==str2:
+    for i in range(len(short), 0, -1):
+        prefix = short[:i]
+        if len(str1)%i==0 and len(str2)%i==0:
+            if prefix*(len(str1)//i)==str1 and prefix*(len(str2)//i)==str2:
                 return prefix
 
     return ""
+
+string1 = input("Enter 1st string: ")
+string2 = input("Enter 2nd string: ")
+print(greatestCommonDivisorOfStrings(string1, string2))
+
+"""
+from math import gcd 
+def greatestCommonDivisorOfStrings(str1, str2):
+    if str1+str2 != str2+str1:
+        return ""
+    else:
+        k=gcd(len(str1),len(str2))
+        prefix = str2[:k]
+        return prefix
+
+print(greatestCommonDivisorOfStrings("ABCABC", "ABC"))   # ABC
+print(greatestCommonDivisorOfStrings("ABABAB", "ABAB"))  # AB
+print(greatestCommonDivisorOfStrings("LEET", "CODE"))    # (empty)
+
+
+
+
+
