@@ -26,6 +26,9 @@ def greatestCommonDivisorOfStrings(str1, str2):
         prefix = str2[:k]
         return prefix
 
+#Add the comment we discussed (concat = Gate 2, GCD = Gate 1) so future-you remembers why.
+#Since the concat check passed, both strings are made of the same small block, so any length that divides both works. The GCD is the largest one."
+
 print(greatestCommonDivisorOfStrings("ABCABC", "ABC"))   # ABC
 print(greatestCommonDivisorOfStrings("ABABAB", "ABAB"))  # AB
 print(greatestCommonDivisorOfStrings("LEET", "CODE"))    # (empty)

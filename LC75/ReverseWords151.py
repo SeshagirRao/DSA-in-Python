@@ -7,18 +7,24 @@ def reverseWords(s:str):
             i-=1
         elif s[i] == " " :
             word=s[i+1 : j+1]
-            j=i
             i-=1
-            words.append(word)
-    if i == 0:
-        word = s[: j+1]
+            j=i
+            if word:
+                words.append(word)
+    word = s[: j+1]
+    if word:
         words.append(word)
     return " ".join(words)
 
+print("[" + reverseWords("the sky") + "]")
 print(reverseWords("the sky is blue"))     # "blue is sky the"
 print(reverseWords("  hello world  "))     # "world hello"
 print(reverseWords("a good   example"))    # "example good a"
 print(reverseWords("single"))  
+print("[" + reverseWords("the sky") + "]")          # [sky the]
+print("[" + reverseWords("a  b") + "]")             # [b a]
+print("[" + reverseWords("  hello world  ") + "]")  # [world hello]
+print("[" + reverseWords("single") + "]")           # [single]
             
 
 
